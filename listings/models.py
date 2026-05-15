@@ -24,7 +24,7 @@ class Listing(models.Model):
     class Meta:
         ordering= ['-list_date']
         indexes = [models.Index(fields=['list_date'])]
-        def __str__(self):
+    def __str__(self):
             return self.title
      
 
